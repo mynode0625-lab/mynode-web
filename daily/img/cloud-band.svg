@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice">
+  <!-- 하루첫말 v4-구름 띠 배경(직접 그림). 연한 파란 하늘이 왼쪽 위·오른쪽 아래 가장자리에서만 흐릿하게 번진다.
+       가운데를 구름 모양으로 비우지 않고(대표님 2026-10-31 "유치해"), 모양 없는 부드러운 빛으로 옅게 둔다. 구름 결은 두 곳만 -->
+  <defs>
+    <filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="80"/></filter>
+    <filter id="wisp" x="-40%" y="-40%" width="180%" height="180%">
+      <feTurbulence type="fractalNoise" baseFrequency=".005 .011" numOctaves="3" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="120" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="30"/>
+    </filter>
+    <radialGradient id="calm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 360) scale(760 420)">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="720" fill="#F4F8FF"/>
+  <g filter="url(#haze)">
+    <ellipse cx="1320" cy="600" rx="380" ry="220" fill="#9CCBF8"/>
+    <ellipse cx="80" cy="140" rx="320" ry="200" fill="#B9DAFB" opacity=".9"/>
+  </g>
+  <g filter="url(#wisp)" fill="#FFFFFF">
+    <ellipse cx="1140" cy="520" rx="220" ry="80" opacity=".8"/>
+    <ellipse cx="260" cy="220" rx="200" ry="70" opacity=".75"/>
+  </g>
+  <rect width="1440" height="720" fill="url(#calm)"/>
+</svg>

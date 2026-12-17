@@ -1,0 +1,7 @@
+/* 하루첫말 지원·처리방침 전용 덧쓰기. 회사 홈과 같이 쓰는 /style.css 뒤에 얹어 색과 글꼴만 맞춘다. */
+:root{
+  --bg:#FCFCFC;--bg2:#F4F8FF;--text:#02051F;--sub:#5F6068;--tint:#145AFF;--tint-soft:#E6EEFF;
+  --card:#F6F7F9;--line:#ECEDF0;
+  --sans:"Pretendard Variable","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+}
+:focus-visible{outline:3px solid var(--tint);outline-offset:3px;border-radius:6px}

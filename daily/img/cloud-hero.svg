@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" preserveAspectRatio="xMidYMid slice">
+  <!-- 하루첫말 v4-구름 Hero 배경(직접 그림). 옅은 하늘빛 흰 바탕에 연한 파란 하늘이 오른쪽 위·아래 가장자리에서만 흐릿하게 비친다.
+       구름 덩어리는 두 곳에만 두고(대표님 2026-10-31 "뭉게가 너무 많아"), 글이 놓이는 왼쪽 위는 모양 없이 부드럽게 옅어진다 -->
+  <defs>
+    <filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="80"/></filter>
+    <filter id="wisp" x="-40%" y="-40%" width="180%" height="180%">
+      <feTurbulence type="fractalNoise" baseFrequency=".004 .009" numOctaves="3" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="140" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="32"/>
+    </filter>
+    <radialGradient id="calm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 300) scale(900 640)">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="960" fill="#F4F8FF"/>
+  <!-- 연한 파란 하늘: 오른쪽 위, 아래 가장자리 두 곳 -->
+  <g filter="url(#haze)">
+    <ellipse cx="1260" cy="60" rx="560" ry="300" fill="#9CCBF8"/>
+    <ellipse cx="900" cy="1010" rx="720" ry="220" fill="#A9D2FA" opacity=".85"/>
+  </g>
+  <!-- 흰 구름 결: 파란 하늘 가장자리 두 곳만 -->
+  <g filter="url(#wisp)" fill="#FFFFFF">
+    <ellipse cx="980" cy="230" rx="320" ry="120" opacity=".85"/>
+    <ellipse cx="640" cy="880" rx="340" ry="100" opacity=".75"/>
+  </g>
+  <!-- 글이 놓이는 쪽은 모양 없이 부드럽게 -->
+  <rect width="1440" height="960" fill="url(#calm)"/>
+</svg>
