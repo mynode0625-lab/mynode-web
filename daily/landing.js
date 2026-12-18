@@ -92,11 +92,13 @@ function setupPhone(reduce, hasIO) {
     do {
       typed.textContent = '';
       phone.classList.remove('typing', 'tap');
-      phone.dataset.scene = 'alarm';
-      await wait(2200); if (!alive()) return;
-      phone.classList.add('tap');
-      await wait(650); if (!alive()) return;
-      phone.classList.remove('tap');
+      if (!once) { // 미리 보기는 알람 화면을 건너뛴다. 3초 동안 그대로면 버튼이 고장 난 것처럼 보인다
+        phone.dataset.scene = 'alarm';
+        await wait(2200); if (!alive()) return;
+        phone.classList.add('tap');
+        await wait(650); if (!alive()) return;
+        phone.classList.remove('tap');
+      }
       phone.classList.add('typing');
       phone.dataset.scene = 'write';
       await wait(700); if (!alive()) return;
