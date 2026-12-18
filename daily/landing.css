@@ -236,10 +236,8 @@ details p{margin:0;padding:0 0 24px;color:var(--sub)}
 /* 사용법 페이지 (/daily/how/): 읽기 너비, 머리글은 왼쪽 시작선 */
 .page-hero{padding:80px 0 88px}
 .page-hero .display{font-size:clamp(31px,4vw,52px)}
-.part{padding:72px 0 0}
 .part .head{max-width:none;margin:0 0 28px;text-align:left}
 .part .steps{max-width:none;margin:0}
-.guide .final{margin-top:96px}
 .compare{width:100%;border-collapse:collapse;table-layout:fixed;border-top:1px solid var(--line)}
 .compare th,.compare td{padding:16px 16px 16px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .compare th{font-size:13px;font-weight:700;color:var(--sub)}
@@ -316,8 +314,6 @@ footer a{color:var(--muted)}
   .contrast{grid-template-columns:1fr;gap:4px}
   .contrast-arrow{justify-self:center;transform:rotate(90deg)}
   .page-hero{padding:56px 0 64px}
-  .part{padding-top:56px}
-  .guide .final{margin-top:64px}
   .cycle{grid-template-columns:1fr 1fr}
   .final{margin:0 8px 32px;border-radius:24px}
   .phone{width:264px;border-radius:44px}
@@ -331,6 +327,10 @@ footer a{color:var(--muted)}
   .top nav a.top-cta{padding:0 14px}
   .cta-l{display:none}
   .cta-s{display:inline}
+}
+@media (max-width:375px){
+  .top nav a{margin-left:8px;font-size:13px}
+  .top nav a.top-cta{padding:0 12px}
 }
 @media (max-width:339px){
   .top nav a:first-child{display:none}

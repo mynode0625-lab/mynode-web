@@ -5,7 +5,7 @@
   --sans:"Pretendard Variable","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
 }
 :focus-visible{outline:3px solid var(--tint);outline-offset:3px;border-radius:6px}
-/* 상단 메뉴: 랜딩과 같은 세 링크 + 신청 버튼. 좁은 화면에서는 '신청'만 보인다 (이름은 aria-label로 같게) */
+/* 상단 메뉴: 랜딩과 같은 네 링크 + 신청 버튼. 좁은 화면에서는 '신청'만 보인다 (이름은 aria-label로 같게) */
 .top nav{display:flex;align-items:center}
 .top nav a{white-space:nowrap}
 .top nav a.top-cta{display:inline-flex;align-items:center;min-height:38px;padding:0 16px;border-radius:999px;background:var(--tint);color:#fff;font-weight:600;opacity:1}
@@ -17,6 +17,10 @@
   .top nav a.top-cta{padding:0 14px}
   .cta-l{display:none}
   .cta-s{display:inline}
+}
+@media (max-width:375px){
+  .top nav a{margin-left:8px;font-size:13px}
+  .top nav a.top-cta{padding:0 12px}
 }
 @media (max-width:339px){
   .top nav a:first-child{display:none}
