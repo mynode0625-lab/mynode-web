@@ -10,15 +10,13 @@
   --btn:#0A0A0A;--btn-hover:#2B2B2B;--on-btn:#FFFFFF;--btn-split:rgba(255,255,255,.35);
   --cloud:rgba(255,255,255,.85);
   --node:#0A0A0A;--edge:#09694F;
-  --serif:"AppleMyungjo","Nanum Myeongjo","Noto Serif KR",serif;
   --sans:"Pretendard Variable","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
-  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   color-scheme:light;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--accent)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
@@ -29,17 +27,19 @@ button{font:inherit}
    로고 PNG는 흰 바탕이라 반투명·흐림(backdrop-filter) 위에서는 흰 사각형이 드러난다 → 불투명 단색 위에서 겹침 효과로 지운다 */
 .top{position:sticky;top:0;z-index:10;background:var(--hero1)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.top nav a{margin-left:20px;font-size:14px;color:var(--text);text-decoration:none}
+.top nav a{margin-left:20px;font-size:14px;font-weight:500;color:var(--text);text-decoration:none}
 .top nav a:hover{color:var(--accent)}
 .logo-mynode{height:20px;width:auto;mix-blend-mode:multiply}
 
 /* 글자 */
-h1,h2,h3{margin:0}
-.eyebrow{font-family:var(--mono);font-size:12px;font-weight:500;line-height:1.4;letter-spacing:.02em;color:var(--accent);margin:0 0 12px}
+h1,h2,h3{line-height:1.3;margin:0;letter-spacing:-.02em}
+.title,.display,h3{text-wrap:balance}
+.lead,p{text-wrap:pretty}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--accent);margin:0 0 12px}
 .eyebrow .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--mint);margin-right:8px;vertical-align:1px}
-.display{font-family:var(--serif);font-size:clamp(36px,6vw,56px);font-weight:700;line-height:1.25;letter-spacing:-.01em}
-.title{font-size:clamp(26px,4vw,34px);font-weight:700;line-height:1.3;letter-spacing:-.015em;margin-bottom:12px}
-.lead{font-size:clamp(17px,2vw,19px);color:var(--sub);margin:18px 0 0}
+.display{font-size:clamp(31px,4vw,52px);font-weight:700;line-height:1.16;letter-spacing:-.045em}
+.title{font-size:clamp(30px,4.4vw,46px);font-weight:700;line-height:1.2;letter-spacing:-.04em;margin-bottom:12px}
+.lead{font-size:clamp(16px,1.6vw,18px);line-height:1.7;color:var(--sub);margin:18px 0 0}
 .sub{color:var(--muted);font-size:14px}
 .mt16{margin-top:16px}
 
@@ -80,17 +80,17 @@ section{padding:88px 0}
 /* 하루첫말 카드: 사이트와 같은 흰 카드 + 가는 선. 하루첫말 색은 앱 아이콘에만 남긴다 */
 .haru{display:grid;grid-template-columns:56px 1fr;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
 .haru img{width:56px;height:56px;border-radius:14px}
-.haru h3{font-size:22px;font-weight:700;line-height:1.35;letter-spacing:-.01em;margin-bottom:8px}
-.haru p{color:var(--sub);margin:0 0 20px}
+.haru h3{font-size:22px;font-weight:700;margin-bottom:8px}
+.haru p{color:var(--sub);font-size:15.5px;line-height:1.65;margin:0 0 20px}
 .badge{display:inline-block;background:var(--badge-bg);color:var(--accent);font-size:12px;font-weight:600;line-height:1.6;padding:2px 10px;border-radius:999px;margin-left:6px;vertical-align:3px}
 @media (max-width:560px){.haru{grid-template-columns:1fr;padding:24px}}
 
 /* 만드는 방식 */
 .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
 .principles div{border:1px solid var(--line);border-radius:12px;padding:24px;background:var(--card)}
-.principles .num{display:block;font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.02em;color:var(--accent);margin-bottom:14px}
-.principles h3{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.01em;margin-bottom:6px}
-.principles p{margin:0;color:var(--sub);font-size:16px}
+.principles .num{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--accent);margin-bottom:14px}
+.principles h3{font-size:20px;font-weight:700;margin-bottom:6px}
+.principles p{margin:0;color:var(--sub);font-size:15.5px;line-height:1.65}
 @media (max-width:760px){.principles{grid-template-columns:1fr}}
 
 /* 메일 주소 + 복사 아이콘 (copy.js) */
@@ -112,7 +112,7 @@ section{padding:88px 0}
 @media (prefers-reduced-motion:reduce){.copy{transition:none}}
 
 /* 바닥글 */
-footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);font-size:13px;line-height:1.8}
+footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);font-size:12.5px;line-height:1.85}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
 footer a{color:var(--muted)}
 footer nav a{margin-right:14px;text-decoration:none}
