@@ -238,6 +238,11 @@ details p{margin:0;padding:0 0 24px;color:var(--sub)}
 .page-hero .display{font-size:clamp(31px,4vw,52px)}
 .part .head{max-width:none;margin:0 0 28px;text-align:left}
 .part .steps{max-width:none;margin:0}
+/* 앱 사용법과 확언 작성법 사이 안내 상자: 위는 섹션 간격, 아래는 바로 다음 섹션과 한 묶음 */
+.part-intro{padding-bottom:0}
+.part-intro+.part{padding-top:48px}
+.part-intro .title{padding:56px 24px;border-radius:24px;background:var(--done);text-align:center}
+@media (max-width:760px){.part-intro+.part{padding-top:32px}.part-intro .title{padding:32px 16px;border-radius:20px}}
 .compare{width:100%;border-collapse:collapse;table-layout:fixed;border-top:1px solid var(--line)}
 .compare th,.compare td{padding:16px 16px 16px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .compare th{font-size:13px;font-weight:700;color:var(--sub)}
