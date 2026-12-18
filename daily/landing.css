@@ -292,6 +292,9 @@ details strong{color:var(--text)}
 }
 
 /* 바닥글 */
+/* 내용이 짧은 페이지(지원): 바닥글을 화면 아래에 붙임 */
+body.fill{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+body.fill main{flex:1}
 footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--muted);font-size:12.5px;line-height:1.85}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
 footer nav a{display:inline-block;padding:11px 0;margin-right:14px;color:var(--muted);text-decoration:none}
