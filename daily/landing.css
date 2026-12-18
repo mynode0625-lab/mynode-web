@@ -46,7 +46,7 @@ section{padding:96px 0}
 h1,h2,h3{line-height:1.3;margin:0;letter-spacing:-.02em}
 .display{font-weight:700;font-size:clamp(38px,6.2vw,64px);line-height:1.16;letter-spacing:-.045em}
 .key{font-style:normal;color:var(--tint)}
-.title{font-size:clamp(30px,4.4vw,46px);font-weight:700;line-height:1.2;letter-spacing:-.04em}
+.title{font-size:clamp(24px,3.2vw,36px);font-weight:700;line-height:1.2;letter-spacing:-.04em}
 .lead{font-size:clamp(16px,1.6vw,18px);color:var(--sub);margin:18px 0 0;line-height:1.7}
 .title,.display,h3{text-wrap:balance}
 .lead,p{text-wrap:pretty}
@@ -67,7 +67,7 @@ h1,h2,h3{line-height:1.3;margin:0;letter-spacing:-.02em}
 
 /* 첫 화면: 화면 가장자리에서 16(휴대폰 8) 들여 놓은 둥근 구름 하늘 판 */
 .hero{position:relative;overflow:hidden;padding:88px 0 104px;isolation:isolate}
-.sky{position:absolute;inset:0 16px;z-index:-1;border-radius:32px;overflow:hidden;background:var(--sky) url(/daily/img/cloud-hero.svg?v=1) center/cover no-repeat}
+.sky{position:absolute;inset:0 16px;z-index:-1;border-radius:32px;overflow:hidden;background:var(--sky) url(/daily/img/cloud-hero.svg?v=2) center/cover no-repeat}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
 .hero-text .display{margin-top:22px;font-size:clamp(31px,4vw,52px)}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:24px}
