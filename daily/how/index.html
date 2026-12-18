@@ -22,7 +22,7 @@
 <link rel="icon" href="/assets/daily-icon.svg?v=2" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/outfit/outfit-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/pretendard/pretendard.css">
-<link rel="stylesheet" href="/daily/landing.css?v=10">
+<link rel="stylesheet" href="/daily/landing.css?v=11">
 </head>
 <body>
 
@@ -36,8 +36,81 @@
   <div class="sky" aria-hidden="true"></div>
   <div class="wrap narrow center">
     <p class="eyebrow">사용법</p>
-    <h1 class="display">확언, 이렇게 써 보세요</h1>
-    <p class="lead">목표를 이미 이룬 것처럼, 날짜와 숫자를 넣어, 한 문장으로. 아침에 1분이면 충분해요.</p>
+    <h1 class="display">알람 한 번, 확언 한 줄이면 됩니다</h1>
+    <p class="lead">아침 알람 → 오늘의 확언 한 줄 → 쌓이는 기록.<br>세 단계로 목표를 매일 아침 다시 만납니다.</p>
+  </div>
+</section>
+
+<!-- 세 단계 자세히: 글과 앱 화면 모형을 나란히, 단계마다 좌우를 바꾼다. 모형은 움직이지 않는다 (.phone.still) -->
+<section class="part walk">
+  <div class="wrap narrow walk-grid">
+    <div class="walk-text">
+      <p class="eyebrow">1단계</p>
+      <h2 class="title">아침 알람</h2>
+      <p class="lead">일어날 시간에 알람을 맞춰 두세요. 매일 아침 그 시간에 알람이 울려요.</p>
+      <ul class="checks">
+        <li>아이폰과 갤럭시 모두 쓸 수 있어요.</li>
+        <li>매일 같은 시간에 맞추면 확언이 아침 습관이 돼요.</li>
+      </ul>
+    </div>
+    <div class="phone still" role="img" aria-label="하루첫말 앱 화면: 6시 30분 알람이 울리고 확언 쓰기 버튼이 보이는 모습">
+      <div class="screen" aria-hidden="true">
+        <div class="status"><span>6:30</span><span class="dots"><i></i><i></i><i></i></span></div>
+        <div class="scene scene-alarm">
+          <p class="s-date">10월 19일 월요일</p>
+          <p class="s-time num">06:30</p>
+          <p class="s-hello">좋은 아침이에요</p>
+          <div class="s-wave"><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="s-pill">확언 쓰기</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="part walk flip">
+  <div class="wrap narrow walk-grid">
+    <div class="walk-text">
+      <p class="eyebrow">2단계</p>
+      <h2 class="title">오늘의 확언 한 줄</h2>
+      <p class="lead">목표를 <strong>이미 이룬 것처럼</strong> 확언 한 줄로 써요. 확언을 저장하면 알람이 꺼져요.</p>
+    </div>
+    <div class="phone still" role="img" aria-label="하루첫말 앱 화면: 오늘의 확언에 '나는 12월 31일까지 300만 원을 모았다.'를 쓰고 저장 버튼이 보이는 모습">
+      <div class="screen" aria-hidden="true">
+        <div class="status"><span>6:30</span><span class="dots"><i></i><i></i><i></i></span></div>
+        <div class="scene scene-write">
+          <p class="s-eyebrow">오늘의 확언</p>
+          <p class="s-guide">목표를 확언 한 줄로 선언해 보세요</p>
+          <div class="s-input">나는 12월 31일까지 300만 원을 모았다.</div>
+          <span class="s-btn">저장</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="part walk">
+  <div class="wrap narrow walk-grid">
+    <div class="walk-text">
+      <p class="eyebrow">3단계</p>
+      <h2 class="title">쌓이는 기록</h2>
+      <p class="lead">쓴 확언은 날짜별 기록으로 쌓여요. 매일 쌓이는 기록이 목표를 다시 떠올리게 하고, 1년이 지나면 내가 어떻게 발전했는지 보여 주는 기록이 돼요.</p>
+      <ul class="checks">
+        <li>기록 탭에서 지난 확언을 날짜별로 다시 볼 수 있어요.</li>
+        <li>며칠째 이어서 썼는지도 함께 보여요.</li>
+      </ul>
+    </div>
+    <div class="phone still" role="img" aria-label="하루첫말 앱 화면: 기록에 12월 18일, 17일, 16일의 확언이 날짜별로 쌓인 모습">
+      <div class="screen" aria-hidden="true">
+        <div class="status"><span>6:30</span><span class="dots"><i></i><i></i><i></i></span></div>
+        <div class="scene scene-log">
+          <p class="s-log-title">기록</p>
+          <div class="s-card"><small>12월 18일</small><p>나는 12월 31일까지 300만 원을 모았다.</p></div>
+          <div class="s-card"><small>12월 17일</small><p>나는 12월 31일까지 300만 원을 모았다.</p></div>
+          <div class="s-card"><small>12월 16일</small><p>나는 12월 31일까지 300만 원을 모았다.</p></div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 

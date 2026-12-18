@@ -250,6 +250,23 @@ details p{margin:0;padding:0 0 24px;color:var(--sub)}
 .cycle li::before{content:counter(c,decimal-leading-zero);display:block;margin-bottom:6px;font-family:var(--num);font-size:14px;color:var(--tint)}
 .examples{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .examples li{display:flex;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);font-weight:600}
+/* 세 단계 자세히: 글 + 움직이지 않는 휴대폰 모형. .flip은 넓은 화면에서만 모형을 왼쪽에 둔다 */
+.walk-grid{display:grid;grid-template-columns:1fr auto;gap:56px;align-items:center}
+.walk-text strong{color:var(--text)}
+.checks{list-style:none;margin:24px 0 0;padding:0}
+.checks li{position:relative;margin-top:10px;padding-left:32px;font-weight:600;font-size:15.5px;line-height:1.6}
+.checks li::before{content:"";position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:50%;background:var(--done) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23145AFF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4L18 8'/%3E%3C/svg%3E") center/14px no-repeat}
+.phone.still .scene{opacity:1;transform:none;transition:none}
+.phone.still .s-wave i{animation:none}
+.phone.still .s-wave i:nth-child(even){height:26px}
+.phone.still .s-wave i:nth-child(3){height:34px}
+.scene-log{align-items:stretch;background:#F6F8FC}
+.s-log-title{margin:8px 0 6px;font-size:22px;font-weight:700}
+.s-card{margin-top:12px;padding:14px 16px;border-radius:14px;background:#fff;border:1px solid #ECEDF0}
+.s-card small{display:block;font-size:12px;font-weight:700;color:#145AFF}
+.s-card p{margin:4px 0 0;font-size:15px;font-weight:600;line-height:1.5}
+@media (min-width:761px){.walk.flip .phone{order:-1}.walk.flip .walk-grid{grid-template-columns:auto 1fr}}
+@media (max-width:760px){.walk-grid{grid-template-columns:1fr;gap:40px}.walk .phone{margin:0 auto}}
 
 /* 휴대폰 하단 고정 버튼 */
 .sticky-cta{display:none}
