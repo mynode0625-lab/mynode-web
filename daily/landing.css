@@ -107,7 +107,7 @@ h1,h2,h3{line-height:1.3;margin:0;letter-spacing:-.02em}
 .scene{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding:78px 24px 32px;opacity:0;transform:scale(.97);transition:opacity .6s ease,transform .6s ease;pointer-events:none}
 .phone[data-scene="alarm"] .scene-alarm,.phone[data-scene="write"] .scene-write,.phone[data-scene="done"] .scene-done{opacity:1;transform:none}
 
-.scene-alarm{background:linear-gradient(180deg,#C9D9FF 0%,#E9EFFF 45%,#FCFCFC 100%)}
+.scene-alarm{background:var(--sky) url(/daily/img/cloud-hero.svg?v=2) center top/cover no-repeat}
 .s-date{margin:20px 0 0;font-size:14px;font-weight:500;color:#5F6068}
 .s-time{margin:2px 0 0;font-size:76px;line-height:1;letter-spacing:-.03em}
 .s-hello{margin:16px 0 0;font-size:19px;font-weight:700}
