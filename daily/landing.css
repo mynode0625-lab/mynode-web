@@ -227,6 +227,17 @@ summary::after{content:"";flex:none;width:28px;height:28px;border-radius:50%;bac
   background-image:linear-gradient(var(--tint),var(--tint)),linear-gradient(var(--tint),var(--tint));background-size:12px 2px,2px 12px;transition:transform .2s}
 details[open] summary::after{transform:rotate(45deg)}
 details p{margin:0;padding:0 0 24px;color:var(--sub)}
+details p:not(:last-child){padding-bottom:12px}
+details strong{color:var(--text)}
+
+/* 지원 페이지 (/daily/support/): 구름 머리글 안 문의 안내와 메일 주소 복사 버튼 (/copy.js) */
+.sub{margin:14px 0 0;color:var(--sub);font-size:14px}
+.mail{display:inline-flex;align-items:center;white-space:nowrap;color:var(--tint)}
+.mail a{color:inherit;text-underline-offset:2px}
+.copy{display:inline-grid;place-items:center;width:22px;height:22px;margin-left:4px;padding:0;border:0;border-radius:6px;background:transparent;color:inherit;cursor:pointer;position:relative;transition:background .15s}
+.copy svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.copy:hover{background:var(--done)}
+.copy.done::after{content:"복사됨";position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);background:var(--text);color:var(--bg);font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;white-space:nowrap}
 
 /* 마지막 신청 띠: 첫 화면과 같은 둥근 구름 하늘 판 */
 .final{margin:0 16px 48px;border-radius:32px;overflow:hidden;background:var(--sky) url(/daily/img/cloud-band.svg?v=1) center/cover no-repeat}

@@ -25,3 +25,20 @@
 @media (max-width:339px){
   .top nav a:first-child{display:none}
 }
+/* 바닥글: 랜딩(landing.css)과 똑같이 보이도록 바닥글 안에서만 맞춘다. 랜딩 바닥글 규칙을 고치면 여기도 같이 고친다. */
+footer{padding:40px 0 56px;color:#6B6E78;line-height:1.85;overflow-wrap:break-word}
+footer .wrap{max-width:1120px;padding:0 24px}
+footer a{color:#6B6E78}
+footer nav a{display:inline-block;padding:11px 0;color:#6B6E78}
+footer nav a:hover{color:var(--tint)}
+.foot-side{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.foot-side nav a:last-child{margin-right:0}
+.foot-sns{display:flex;gap:4px;margin:0 -12px 0 0}
+.foot-sns a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;color:var(--sub)}
+.foot-sns a:hover{color:var(--tint);background:var(--line)}
+.foot-sns svg{width:20px;height:20px;fill:currentColor}
+@media (max-width:760px){
+  footer .wrap{padding:0 20px}
+  .foot-side{align-items:flex-start}
+  .foot-sns{margin:0 0 0 -12px}
+}
