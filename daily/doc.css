@@ -34,3 +34,9 @@ footer nav a:hover{color:var(--tint)}
   .foot-side{align-items:flex-start}
   .foot-sns{margin:0 0 0 -12px}
 }
+/* 이용약관: 조·항 목록 간격, 긴 주소 줄바꿈 */
+.doc ol,.doc ul{margin:8px 0;padding-left:22px}
+.doc li{margin:6px 0}
+.doc li ul{margin:6px 0 0}
+.note ul{margin:10px 0 0}
+.doc a{overflow-wrap:anywhere}

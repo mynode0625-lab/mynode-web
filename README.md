@@ -11,6 +11,7 @@
 | `/daily/how/` | `daily/how/index.html` | `daily/landing.css` | 없음 |
 | `/daily/faq/` | `daily/faq/index.html` | `daily/landing.css` | `copy.js` (쓰는 곳 없음) |
 | `/daily/support/` | `daily/support/index.html` | `daily/landing.css` | `copy.js` |
+| `/daily/terms/` | `daily/terms/index.html` | `style.css` + `daily/doc.css` | `copy.js` (쓰는 곳 없음) |
 | `/daily/privacy/` | `daily/privacy/index.html` | `style.css` + `daily/doc.css` | `copy.js` |
 | `/film/`, `/en/film/` | `film/index.html`, `en/film/index.html` | `film/film.css` | `film/count.js` |
 
@@ -27,7 +28,7 @@
 
 같은 내용이 여러 파일에 복사돼 있습니다. 한 곳만 고치면 서로 어긋납니다.
 
-- **상단 메뉴와 맨 아래(푸터):** 하루첫말 5개 페이지(`daily/`, `how/`, `faq/`, `support/`, `privacy/`)에 같은 마크업이 들어 있습니다.
+- **상단 메뉴와 맨 아래(푸터):** 하루첫말 6개 페이지(`daily/`, `how/`, `faq/`, `support/`, `terms/`, `privacy/`)에 같은 마크업이 들어 있습니다. 회사 홈(`index.html`) 푸터에도 회사 정보 줄(전화 포함)과 이용약관·개인정보처리방침 링크가 있습니다.
 - **푸터 스타일:** `daily/landing.css`와 `daily/doc.css`에 같은 규칙이 있습니다.
 - **질문과 답:**
   - `daily/faq/index.html`은 화면 문구와 `<script type="application/ld+json">` 안의 FAQPage 정보가 같아야 합니다.
