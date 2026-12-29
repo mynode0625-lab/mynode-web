@@ -36,13 +36,8 @@ a{color:var(--tint)}
 .top nav{display:flex}
 .top nav a{display:inline-flex;align-items:center;min-height:44px;margin-left:22px;font-size:14px;font-weight:500;color:var(--sub);text-decoration:none}
 .top nav a:hover{color:var(--tint)}
-/* 상단 신청 버튼: 좁은 화면에서는 '신청'만 보인다 (이름은 aria-label로 같게) */
 .top nav{align-items:center}
 .top nav a{white-space:nowrap}
-.top nav a.top-cta{min-height:38px;padding:0 16px;border-radius:999px;background:var(--fill);color:var(--on-fill);font-weight:600;box-shadow:var(--btn-shadow)}
-.top nav a.top-cta:hover{background:var(--fill-hover);color:var(--on-fill)}
-.top-cta:focus-visible{border-radius:999px}
-.cta-s{display:none}
 .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .logo-daily{display:flex;align-items:center;gap:9px;min-height:44px;color:var(--text);text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
 .logo-daily img{border-radius:8px}
@@ -65,21 +60,11 @@ h1,h2,h3{line-height:1.3;margin:0;letter-spacing:-.02em}
 .badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--tint);animation:blink 2.4s ease-in-out infinite}
 @keyframes blink{50%{opacity:.25}}
 
-/* 채움 버튼은 신청 하나뿐 */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 30px;border-radius:999px;background:var(--fill);color:var(--on-fill);font-weight:600;font-size:17px;text-decoration:none;letter-spacing:-.01em;box-shadow:var(--btn-shadow);transition:transform .15s,background .15s}
-.btn::after{content:"→";font-weight:600;transition:transform .15s}
-.btn:hover{background:var(--fill-hover);transform:translateY(-1px)}
-.btn:hover::after{transform:translateX(3px)}
-.btn:active{transform:translateY(0)}
-.btn:focus-visible{outline-offset:4px;border-radius:999px}
-
 /* 첫 화면: 화면 가장자리에서 16(휴대폰 8) 들여 놓은 둥근 구름 하늘 판 */
 .hero{position:relative;overflow:hidden;padding:88px 0 104px;isolation:isolate}
 .sky{position:absolute;inset:0 16px;z-index:-1;border-radius:32px;overflow:hidden;background:var(--sky) url(/daily/img/cloud-hero.svg?v=2) center/cover no-repeat}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
 .hero-text .display{margin-top:22px;font-size:clamp(31px,4vw,52px)}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:24px}
-.cta-note{font-size:14px;color:var(--muted)}
 .hero-art{display:flex;flex-direction:column;align-items:center}
 
 /* 목표 한 줄 입력 카드. 스크립트가 꺼져 있으면 미리 보기를 할 수 없으니 숨긴다 */
@@ -91,9 +76,9 @@ h1,h2,h3{line-height:1.3;margin:0;letter-spacing:-.02em}
 .try textarea:focus{outline:none;border-color:var(--tint);box-shadow:0 0 0 3px rgba(20,90,255,.25)}
 .try-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
 .link-btn{min-height:44px;padding:8px 0;border:0;background:none;font:inherit;font-size:14px;font-weight:600;color:var(--tint);cursor:pointer}
-.btn-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--surface);color:var(--text);border:1px solid var(--line-strong);box-shadow:0 1px 2px rgba(16,24,40,.06);font:inherit;font-weight:600;font-size:15px;cursor:pointer}
-.btn-ghost:hover{background:#F6F8FF;border-color:#C9D6FF}
-.btn-ghost:focus-visible{border-radius:999px}
+.btn-try{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 23px;border-radius:999px;background:var(--fill);color:var(--on-fill);border:0;font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.btn-try:hover{background:var(--fill-hover)}
+.btn-try:focus-visible{border-radius:999px}
 .try-hint{position:absolute;right:16px;top:-30px;display:flex;align-items:flex-end;gap:2px;font-size:14px;font-weight:600;color:var(--tint);transform:rotate(-4deg)}
 .try-hint svg{width:34px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transform:translateY(14px)}
 
@@ -241,11 +226,6 @@ details strong{color:var(--text)}
 .copy:hover{background:var(--done)}
 .copy.done::after{content:"복사됨";position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);background:var(--text);color:var(--bg);font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;white-space:nowrap}
 
-/* 마지막 신청 띠: 첫 화면과 같은 둥근 구름 하늘 판 */
-.final{margin:0 16px 48px;border-radius:32px;overflow:hidden;background:var(--sky) url(/daily/img/cloud-band.svg?v=1) center/cover no-repeat}
-.final-icon{margin:0 auto 28px;border-radius:14px;box-shadow:var(--card-shadow)}
-.final .lead{margin-bottom:36px}
-
 /* 사용법 페이지 (/daily/how/): 읽기 너비, 머리글은 왼쪽 시작선 */
 .page-hero{padding:80px 0 88px}
 .page-hero .display{font-size:clamp(31px,4vw,52px)}
@@ -284,15 +264,6 @@ details strong{color:var(--text)}
 @media (min-width:761px){.walk.flip .phone{order:-1}.walk.flip .walk-grid{grid-template-columns:auto 1fr}}
 @media (max-width:760px){.walk-grid{grid-template-columns:1fr;gap:40px}.walk .phone{margin:0 auto}}
 
-/* 휴대폰 하단 고정 버튼 */
-.sticky-cta{display:none}
-@media (max-width:760px){
-  .js .sticky-cta{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s ease;visibility:hidden}
-  .js .sticky-cta.show{transform:none;visibility:visible}
-  .sticky-cta .btn{width:100%}
-  .js footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
-}
-
 /* 바닥글 */
 /* 내용이 짧은 페이지(지원): 바닥글을 화면 아래에 붙임 */
 body.fill{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
@@ -324,7 +295,6 @@ footer a{color:var(--muted)}
   .hero-grid{grid-template-columns:1fr}
   .hero-text{text-align:center}
   .try{margin-left:auto;margin-right:auto}
-  .cta{justify-content:center}
   /* 한 칸으로 쌓이면 머리글을 단계 글과 같은 520 칸의 왼쪽 시작선에 맞춘다 */
   #how .head{max-width:520px;text-align:left}
   .steps{grid-template-columns:1fr;gap:40px;max-width:520px;margin:0 auto}
@@ -351,7 +321,6 @@ footer a{color:var(--muted)}
   .contrast-arrow{justify-self:center;transform:rotate(90deg)}
   .page-hero{padding:56px 0 64px}
   .cycle{grid-template-columns:1fr 1fr}
-  .final{margin:0 8px 32px;border-radius:24px}
   .phone{width:264px;border-radius:44px}
   .screen{height:540px;border-radius:34px}
   .s-time{font-size:68px}
@@ -360,19 +329,14 @@ footer a{color:var(--muted)}
 }
 @media (max-width:480px){
   .top nav a{margin-left:12px}
-  .top nav a.top-cta{padding:0 14px}
-  .cta-l{display:none}
-  .cta-s{display:inline}
 }
 @media (max-width:375px){
   .top nav a{margin-left:8px;font-size:13px}
-  .top nav a.top-cta{padding:0 12px}
 }
 @media (max-width:339px){
   .top nav a:first-child{display:none}
 }
 @media (max-width:360px){
-  .btn{padding:0 22px;font-size:16px}
   .try{padding:20px}
 }
 

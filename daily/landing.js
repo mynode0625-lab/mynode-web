@@ -40,7 +40,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   setupTry(setupPhone(reduce, hasIO), reduce);
   setupGallery(reduce);
-  setupSticky(hasIO);
 });
 
 // 휴대폰 모형: 알람 → '확언 쓰기' 누름 → 한 줄 쓰기 → 저장
@@ -204,26 +203,4 @@ function setupGallery(reduce) {
   window.addEventListener('resize', update);
   nav.hidden = false;
   update();
-}
-
-// 휴대폰 하단 고정 신청 버튼: 히어로를 지난 뒤, 다른 신청 버튼·푸터가 안 보일 때만
-function setupSticky(hasIO) {
-  const sticky = document.querySelector('.sticky-cta');
-  const link = sticky && sticky.querySelector('a');
-  const anchors = ['#hero-cta', '#final-cta', 'footer'].map((s) => document.querySelector(s)).filter(Boolean);
-  if (!sticky || !link || !hasIO || anchors.length < 3) return;
-
-  const seen = new Set();
-  let passedHero = false;
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
-      if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target);
-      if (e.target === anchors[0]) passedHero = !e.isIntersecting && e.boundingClientRect.top < 0;
-    });
-    const show = passedHero && seen.size === 0;
-    sticky.classList.toggle('show', show);
-    sticky.setAttribute('aria-hidden', show ? 'false' : 'true');
-    link.tabIndex = show ? 0 : -1;
-  });
-  anchors.forEach((el) => io.observe(el));
 }

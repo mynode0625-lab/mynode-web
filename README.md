@@ -17,7 +17,7 @@
 모든 페이지는 `assets/fonts/pretendard/pretendard.css`도 불러옵니다.
 
 - `copy.js`: `data-copy`가 달린 버튼을 누르면 메일 주소를 복사합니다.
-- `daily/landing.js`: 랜딩의 휴대폰 그림 움직임, 미리 보기, 스크롤 등장 효과, 하단 고정 신청 버튼을 맡습니다.
+- `daily/landing.js`: 랜딩의 휴대폰 그림 움직임, 미리 보기, 스크롤 등장 효과를 맡습니다.
 
 그 밖의 파일:
 - `sitemap.xml`, `robots.txt`, `llms.txt`: 검색엔진과 AI 검색용 안내입니다.
